@@ -1,0 +1,109 @@
+.passport-maker {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.maker-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.controls-row {
+  display: flex;
+  gap: 2rem;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.controls-row label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.controls-row select, .controls-row input[type="color"] {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+
+.controls-row select option {
+  background: #1e293b;
+}
+
+.preview-panels {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+}
+
+.single-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.cropped-img {
+  width: 100%;
+  max-width: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.a4-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.a4-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 210 / 297;
+  background: white;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  overflow: hidden;
+}
+
+.layout-slot {
+  position: absolute;
+  border: 1px dashed #ccc;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.layout-slot:hover {
+  border-color: var(--primary);
+  opacity: 0.8;
+}
+
+.layout-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.layout-slot.inactive {
+  background: #f1f5f9;
+}
+
+.deleted-mark {
+  color: #ef4444;
+  font-size: 1.5rem;
+  pointer-events: none;
+}
